@@ -1,0 +1,197 @@
+/* RESET */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: Arial, sans-serif;
+}
+
+/* BODY */
+body {
+    background: #f4f9ff;
+    color: #333;
+    line-height: 1.6;
+}
+
+/* NAVBAR */
+nav {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    background: linear-gradient(90deg, #0066ff, #00c2a8);
+    padding: 15px 30px;
+    color: white;
+    position: sticky;
+    top: 0;
+    z-index: 1000;
+}
+
+nav strong {
+    font-size: 20px;
+}
+
+.nav-links a {
+    color: white;
+    text-decoration: none;
+    margin: 0 10px;
+    font-weight: bold;
+    transition: 0.3s;
+}
+
+.nav-links a:hover {
+    color: #ffe600;
+}
+
+/* LOGIN BUTTON */
+.login-btn {
+    background: white;
+    color: #0066ff !important;
+    padding: 5px 10px;
+    border-radius: 5px;
+}
+
+/* HERO SECTION */
+.hero {
+    background: linear-gradient(rgba(0,102,255,0.7), rgba(0,194,168,0.7)),
+    url("https://images.unsplash.com/photo-1580281657527-47f249e8f3f8");
+    background-size: cover;
+    background-position: center;
+    height: 90vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    text-align: center;
+    color: white;
+}
+
+.hero-content h1 {
+    font-size: 50px;
+    margin-bottom: 10px;
+}
+
+.hero-content p {
+    font-size: 18px;
+    margin-bottom: 20px;
+}
+
+/* BUTTONS */
+button {
+    padding: 10px 20px;
+    border: none;
+    cursor: pointer;
+    border-radius: 5px;
+    background: #00c2a8;
+    color: white;
+    font-weight: bold;
+    transition: 0.3s;
+}
+
+button:hover {
+    background: #0066ff;
+}
+
+.secondary {
+    background: white;
+    color: #0066ff;
+}
+
+/* CONTAINER */
+.container {
+    width: 85%;
+    margin: auto;
+    padding: 40px 0;
+}
+
+/* SECTIONS */
+section {
+    padding: 40px 0;
+}
+
+/* HEADINGS */
+h2 {
+    color: #0066ff;
+    margin-bottom: 15px;
+}
+
+/* ABOUT */
+.about p {
+    margin-bottom: 10px;
+}
+
+/* COUNTRIES LIST */
+#countries ul {
+    list-style: none;
+}
+
+#countries li {
+    background: #e6f7ff;
+    margin: 8px 0;
+    padding: 10px;
+    border-left: 5px solid #00c2a8;
+}
+
+#countries a {
+    text-decoration: none;
+    color: #0066ff;
+    font-weight: bold;
+}
+
+/* DOCTOR SEARCH */
+input, select {
+    padding: 10px;
+    margin: 10px 5px;
+    border: 1px solid #ccc;
+    border-radius: 5px;
+}
+
+/* TABLE */
+table {
+    margin-top: 15px;
+    border-collapse: collapse;
+    background: white;
+}
+
+th {
+    background: #0066ff;
+    color: white;
+    padding: 10px;
+}
+
+td {
+    padding: 10px;
+    text-align: center;
+}
+
+tr:nth-child(even) {
+    background: #f2f2f2;
+}
+
+/* LOGIN FORM */
+form {
+    background: white;
+    padding: 20px;
+    border-radius: 10px;
+    box-shadow: 0 0 10px rgba(0,0,0,0.1);
+    width: 300px;
+}
+
+form input {
+    width: 100%;
+    padding: 10px;
+    margin-bottom: 10px;
+}
+
+/* SPECIALIZATION LIST */
+#specializations ul {
+    list-style: square;
+    padding-left: 20px;
+}
+
+/* FOOTER STYLE (if you add later) */
+footer {
+    text-align: center;
+    padding: 20px;
+    background: #0066ff;
+    color: white;
+    margin-top: 40px;
+}
